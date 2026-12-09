@@ -98,7 +98,7 @@ export const DATA = {
         ['¿En qué posición se realiza?', 'Se utilizan posiciones cómodas y seguras para el embarazo, generalmente de lado y con apoyos.'],
       ]},
     { slug: 'psicoterapia', name: 'Psicoterapia', cat: 'Mente y emoción', icon: 'i-psico', mode: 'Virtual o presencial', plans: [],
-      answer: '[Definición de psicoterapia por confirmar] Espacio de acompañamiento terapéutico para comprender tus emociones, trabajar tus procesos personales y fortalecer tu bienestar mental.',
+      answer: 'Espacio de acompañamiento terapéutico para comprender tus emociones, trabajar tus procesos personales y fortalecer tu bienestar mental.',
       benefits: ['Espacio seguro para expresarte', 'Herramientas para gestionar emociones', 'Mayor autoconocimiento', 'Acompañamiento en procesos personales'],
       forWho: ['Personas que atraviesan momentos difíciles', 'Quienes desean conocerse mejor', 'Quienes buscan acompañamiento emocional'],
       faqs: [
