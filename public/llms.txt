@@ -11,7 +11,7 @@
 
 ## Páginas principales
 - [Inicio](https://www.anamgra.com/)
-- [Todas las terapias](https://www.anamgra.com/terapias/): índice de las 11 terapias, por categoría.
+- [Todas las terapias](https://www.anamgra.com/terapias/): índice de las 12 terapias, por categoría.
 - [Todas las experiencias](https://www.anamgra.com/experiencias/): comparación de las 3 experiencias con precios y duración.
 - [Dra. Irina Pérez](https://www.anamgra.com/irina-perez/): formación y trayectoria de la fundadora.
 - [Blog](https://www.anamgra.com/blog/): guías sobre terapias complementarias.
@@ -23,6 +23,7 @@
 - [Reflexología](https://www.anamgra.com/terapias/reflexologia/): La reflexología es una técnica terapéutica que trabaja puntos específicos de los pies relacionados con diferentes áreas del cuerpo, promoviendo relajación, equilibrio y bienestar general. Modalidad: Presencial en Orlando, FL.
 - [Cupping](https://www.anamgra.com/terapias/cupping/): El cupping es una técnica corporal que utiliza ventosas sobre la piel para generar una succión controlada. Modalidad: Presencial en Orlando, FL.
 - [Piedras calientes](https://www.anamgra.com/terapias/piedras-calientes/): El masaje con piedras calientes es una técnica que incorpora piedras previamente calentadas para proporcionar calor, relajación y una experiencia corporal profundamente reconfortante.. Modalidad: Presencial en Orlando, FL.
+- [Masaje relajante](https://www.anamgra.com/terapias/masaje-relajante/): El masaje relajante es un masaje de movimientos suaves y ritmo pausado que busca ayudarte a soltar la tensión, descansar y desconectar del estrés del día a día. Modalidad: Presencial en Orlando, FL.
 - [Masaje terapéutico](https://www.anamgra.com/terapias/masaje-terapeutico/): El masaje terapéutico es un masaje personalizado enfocado en aliviar tensión y molestias musculares, mejorar la circulación y favorecer la movilidad y la relajación.. Modalidad: Presencial en Orlando, FL.
 - [Masaje prenatal](https://www.anamgra.com/terapias/masaje-prenatal/): El masaje prenatal es un masaje suave y especializado para ayudar a aliviar la tensión muscular, el cansancio y las molestias comunes durante el embarazo, brindando relajación y bienestar.. Modalidad: Presencial en Orlando, FL.
 - [Psicoterapia](https://www.anamgra.com/terapias/psicoterapia/): Espacio de acompañamiento terapéutico para comprender tus emociones, trabajar tus procesos personales y fortalecer tu bienestar mental.. Modalidad: Virtual o presencial.
@@ -35,6 +36,8 @@
 - [Experiencia Renacer](https://www.anamgra.com/experiencias/renacer/): Baño de pies + Reflexología podal + Exfoliación + Meditación. 60 minutos, $85. Presencial en Orlando, FL.
 
 ## Blog
+- [Masaje relajante o terapéutico: cuál elegir según lo que sientes](https://www.anamgra.com/blog/masaje-relajante-o-terapeutico-cual-elegir/)
+- [Masaje para el estrés: qué dice la investigación y qué esperar](https://www.anamgra.com/blog/masaje-para-el-estres-que-dice-la-investigacion/)
 - [¿Qué es el Reiki y cómo funciona? Qué esperar en tu primera sesión](https://www.anamgra.com/blog/que-es-el-reiki-primera-sesion/)
 - [Terapias holísticas y atención médica: cómo combinarlas con seguridad](https://www.anamgra.com/blog/terapias-complementarias-y-atencion-medica/)
 - [Masaje prenatal: cuándo es seguro y cómo prepararte](https://www.anamgra.com/blog/masaje-prenatal-lo-que-debes-saber/)

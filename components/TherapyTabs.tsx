@@ -50,7 +50,7 @@ export default function TherapyTabs({ groups }: { groups: Group[] }) {
           ))}
         </div>
       </div>
-      {/* Se renderizan TODAS las categorías (las inactivas ocultas) para que los enlaces a las 11 terapias estén en el HTML inicial. */}
+      {/* Se renderizan TODAS las categorías (las inactivas ocultas) para que los enlaces a las 12 terapias estén en el HTML inicial. */}
       {groups.map((g, gi) => (
         <div
           key={g.label}

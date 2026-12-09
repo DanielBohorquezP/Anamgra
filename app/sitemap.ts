@@ -11,6 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u("/blog/", D.updated, 0.7),
     ...D.services.map((x) => u(`/terapias/${x.slug}/`, D.updated, 0.9)),
     ...D.plans.map((x) => u(`/experiencias/${x.slug}/`, D.updated, 0.9)),
-    ...D.posts.map((x) => u(`/blog/${x.slug}/`, D.updated, 0.6)),
+    ...D.posts.map((x) => u(`/blog/${x.slug}/`, x.date > D.updated ? x.date : D.updated, 0.6)),
   ];
 }

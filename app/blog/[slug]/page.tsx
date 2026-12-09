@@ -109,7 +109,7 @@ export default async function ArticuloPage({ params }: Props) {
                 <img src="/assets/irina-1.jpg" alt="Dra. Irina Pérez" width={44} height={44} style={s("width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex-shrink:0")} />
                 <div style={s("line-height:1.5")}>
                   <div>Por <A href="/irina-perez/" css="color:#110366;border-bottom:1px solid #FDBF3B">{a.name}</A></div>
-                  <div style={s("color:rgba(17,3,102,0.7)")}>Publicado el <time dateTime={p.date}>{p.dateLabel}</time> · Actualizado el <time dateTime={DATA.updated}>{DATA.updatedLabel}</time></div>
+                  <div style={s("color:rgba(17,3,102,0.7)")}>Publicado el <time dateTime={p.date}>{p.dateLabel}</time>{DATA.updated > p.date && <> · Actualizado el <time dateTime={DATA.updated}>{DATA.updatedLabel}</time></>}</div>
                 </div>
               </div>
             </header>

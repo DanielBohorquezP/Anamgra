@@ -181,7 +181,7 @@ export const irinaLd = () => ({
     { "@type": "CollegeOrUniversity", name: "TECH Universidad Tecnológica" },
     { "@type": "EducationalOrganization", name: "Hyphen Beauty and Massage School" },
   ],
-  knowsAbout: ["Reiki", "Terapia con poliedros", "Homeopatía", "Esencias florales", "Terapia con Ángeles", "Reflexología podal", "Masaje terapéutico", "Masaje prenatal", "Medicina estética"],
+  knowsAbout: ["Reiki", "Terapia con poliedros", "Homeopatía", "Esencias florales", "Terapia con Ángeles", "Reflexología podal", "Masaje relajante", "Masaje terapéutico", "Masaje prenatal", "Medicina estética"],
 });
 
 /* ---------- Terapias ---------- */
@@ -196,11 +196,11 @@ function snippet(answer: string) {
 const SERVICE_SEO: Record<string, { title: string; description: string }> = {
   reiki: {
     title: "Reiki en Orlando y online: sesión con la Dra. Irina Pérez",
-    description: "Sesión de Reiki en Orlando, FL o por videollamada: relajación y equilibrio con la Dra. Irina Pérez. 60 minutos, con cita previa. Reserva por WhatsApp.",
+    description: "¿Qué es el Reiki? Sesión en Orlando, FL o por videollamada: relajación y equilibrio con la Dra. Irina Pérez. 60 min con cita previa. Reserva por WhatsApp.",
   },
   cupping: {
-    title: "Cupping (ventosas) presencial en Orlando, FL | AnamGra",
-    description: "Cupping con ventosas presencial en Orlando, FL: alivia la tensión muscular con una técnica corporal personalizada. Sesión de 60 min con cita previa.",
+    title: "Cupping Therapy (ventosas) en Orlando, FL | AnamGra",
+    description: "Cupping therapy con ventosas, presencial en Orlando, FL: alivia la tensión muscular con una técnica corporal personalizada. 60 min con cita previa.",
   },
   homeopatia: {
     title: "Homeopatía en Orlando y online: consulta médica | AnamGra",
@@ -213,6 +213,10 @@ const SERVICE_SEO: Record<string, { title: string; description: string }> = {
   "masaje-terapeutico": {
     title: "Masaje terapéutico en Orlando y Davenport, FL | AnamGra",
     description: "Masaje terapéutico en Orlando y Davenport, FL para aliviar tensión muscular y mejorar la movilidad. Sesiones personalizadas con cita previa.",
+  },
+  "masaje-relajante": {
+    title: "Masaje relajante en Orlando y Davenport, FL | AnamGra",
+    description: "Masaje relajante en Orlando y Davenport, FL: movimientos suaves para soltar la tensión y desconectar del estrés. 60 minutos con cita previa.",
   },
   "masaje-prenatal": {
     title: "Masaje prenatal en Orlando y Davenport, FL | AnamGra",
@@ -322,7 +326,7 @@ export const terapiasMeta = (): Metadata =>
   meta({
     title: "Terapias holísticas en Orlando y online: Reiki, masajes y más | AnamGra",
     description:
-      "Las 11 terapias de AnamGra en Orlando, FL y online: Reiki, reflexología, masaje terapéutico y prenatal, cupping, esencias florales, homeopatía y más. Con cita previa.",
+      "Las 12 terapias de AnamGra en Orlando, FL y online: Reiki, reflexología, masajes relajante, terapéutico y prenatal, cupping, esencias florales, homeopatía y más. Con cita previa.",
     path: "/terapias/",
   });
 
@@ -417,7 +421,7 @@ export const postLd = (p: Post) => {
         headline: p.title,
         description: p.excerpt,
         datePublished: p.date,
-        dateModified: D.updated,
+        dateModified: p.date > D.updated ? p.date : D.updated,
         author: { "@id": AUTHOR },
         publisher: { "@id": BIZ },
         mainEntityOfPage: `${SITE}${path}`,

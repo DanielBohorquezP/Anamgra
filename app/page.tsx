@@ -18,6 +18,7 @@ const groups: Group[] = [
     T("Reflexología", "i-reflexo", "reflexologia", "Técnica terapéutica que trabaja puntos específicos de los pies relacionados con diferentes áreas del cuerpo, promoviendo relajación, equilibrio y bienestar general."),
     T("Cupping", "i-cupping", "cupping", "Técnica corporal que utiliza ventosas sobre la piel para generar una succión controlada. Puede formar parte de un tratamiento de relajación y bienestar muscular."),
     T("Piedras calientes", "i-piedras", "piedras-calientes", "Técnica de masaje que incorpora piedras previamente calentadas para proporcionar calor, relajación y una experiencia corporal profundamente reconfortante."),
+    T("Masaje relajante", "i-masaje", "masaje-relajante", "Masaje de movimientos suaves y ritmo pausado para ayudarte a soltar la tensión, descansar y desconectar del estrés del día a día."),
     T("Masaje terapéutico", "i-masaje", "masaje-terapeutico", "Masaje personalizado enfocado en aliviar tensión y molestias musculares, mejorar la circulación y favorecer la movilidad y la relajación."),
     T("Masaje prenatal", "i-prenatal", "masaje-prenatal", "Masaje suave y especializado para ayudar a aliviar la tensión muscular, el cansancio y las molestias comunes durante el embarazo, brindando relajación y bienestar."),
   ] },
@@ -154,7 +155,7 @@ export default function Home() {
             </div>
             <div style={s("display:flex;flex-wrap:wrap;gap:36px;margin-top:32px")}>
               <div><div style={s("font-size:44px;line-height:1")}>20+</div><div style={s(`font-family:${UI};font-size:13px;letter-spacing:0.06em;color:#3A2E80;margin-top:6px`)}>años de experiencia</div></div>
-              <div><div style={s("font-size:44px;line-height:1")}>11</div><A href="/terapias/" css={`display:block;font-family:${UI};font-size:13px;letter-spacing:0.06em;color:#3A2E80;margin-top:6px;border-bottom:1px solid #FDBF3B`}>terapias integradas</A></div>
+              <div><div style={s("font-size:44px;line-height:1")}>12</div><A href="/terapias/" css={`display:block;font-family:${UI};font-size:13px;letter-spacing:0.06em;color:#3A2E80;margin-top:6px;border-bottom:1px solid #FDBF3B`}>terapias integradas</A></div>
             </div>
             <div style={s(`display:flex;flex-wrap:wrap;gap:14px;margin-top:36px;font-family:${UI}`)}>
               <A href="/irina-perez/" pill cls="btn-navy" css="display:inline-flex;align-items:center;gap:10px;background:#110366;color:#FEFAFF;padding:15px 30px;border-radius:999px;font-size:14px;letter-spacing:0.04em">Conoce su historia <span>→</span></A>
