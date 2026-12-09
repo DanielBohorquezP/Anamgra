@@ -11,7 +11,7 @@
 
 ## Páginas principales
 - [Inicio](https://www.anamgra.com/)
-- [Todas las terapias](https://www.anamgra.com/terapias/): índice de las 12 terapias, por categoría.
+- [Todas las terapias](https://www.anamgra.com/terapias/): índice de las 11 terapias, por categoría.
 - [Todas las experiencias](https://www.anamgra.com/experiencias/): comparación de las 3 experiencias con precios y duración.
 - [Dra. Irina Pérez](https://www.anamgra.com/irina-perez/): formación y trayectoria de la fundadora.
 - [Blog](https://www.anamgra.com/blog/): guías sobre terapias complementarias.
@@ -26,7 +26,6 @@
 - [Masaje relajante](https://www.anamgra.com/terapias/masaje-relajante/): El masaje relajante es un masaje de movimientos suaves y ritmo pausado que busca ayudarte a soltar la tensión, descansar y desconectar del estrés del día a día. Modalidad: Presencial en Orlando, FL.
 - [Masaje terapéutico](https://www.anamgra.com/terapias/masaje-terapeutico/): El masaje terapéutico es un masaje personalizado enfocado en aliviar tensión y molestias musculares, mejorar la circulación y favorecer la movilidad y la relajación.. Modalidad: Presencial en Orlando, FL.
 - [Masaje prenatal](https://www.anamgra.com/terapias/masaje-prenatal/): El masaje prenatal es un masaje suave y especializado para ayudar a aliviar la tensión muscular, el cansancio y las molestias comunes durante el embarazo, brindando relajación y bienestar.. Modalidad: Presencial en Orlando, FL.
-- [Psicoterapia](https://www.anamgra.com/terapias/psicoterapia/): Espacio de acompañamiento terapéutico para comprender tus emociones, trabajar tus procesos personales y fortalecer tu bienestar mental.. Modalidad: Virtual o presencial.
 - [Esencias florales](https://www.anamgra.com/terapias/esencias-florales/): Las esencias florales son un acompañamiento basado en preparados florales, utilizado dentro de un enfoque holístico para trabajar aspectos emocionales y favorecer el bienestar personal. Modalidad: Virtual o presencial.
 - [Homeopatía](https://www.anamgra.com/terapias/homeopatia/): La homeopatía es un sistema de medicina complementaria que utiliza preparados altamente diluidos, seleccionados de acuerdo con las características individuales de cada persona.. Modalidad: Virtual o presencial.
 

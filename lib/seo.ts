@@ -326,7 +326,7 @@ export const terapiasMeta = (): Metadata =>
   meta({
     title: "Terapias holísticas en Orlando y online: Reiki, masajes y más | AnamGra",
     description:
-      "Las 12 terapias de AnamGra en Orlando, FL y online: Reiki, reflexología, masajes relajante, terapéutico y prenatal, cupping, esencias florales, homeopatía y más. Con cita previa.",
+      "Las 11 terapias de AnamGra en Orlando, FL y online: Reiki, reflexología, masajes relajante, terapéutico y prenatal, cupping, esencias florales, homeopatía y más. Con cita previa.",
     path: "/terapias/",
   });
 

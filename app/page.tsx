@@ -23,7 +23,6 @@ const groups: Group[] = [
     T("Masaje prenatal", "i-prenatal", "masaje-prenatal", "Masaje suave y especializado para ayudar a aliviar la tensión muscular, el cansancio y las molestias comunes durante el embarazo, brindando relajación y bienestar."),
   ] },
   { label: "Mente y emoción", items: [
-    T("Psicoterapia", "i-psico", "psicoterapia", "Espacio de acompañamiento terapéutico para comprender tus emociones, trabajar tus procesos personales y fortalecer tu bienestar mental."),
     T("Esencias florales", "i-esencias", "esencias-florales", "Acompañamiento basado en esencias florales utilizado dentro de un enfoque holístico para trabajar aspectos emocionales y favorecer el bienestar personal."),
     T("Homeopatía", "i-homeo", "homeopatia", "Sistema de medicina complementaria que utiliza preparados altamente diluidos, seleccionados de acuerdo con las características individuales de cada persona."),
   ] },
@@ -155,7 +154,7 @@ export default function Home() {
             </div>
             <div style={s("display:flex;flex-wrap:wrap;gap:36px;margin-top:32px")}>
               <div><div style={s("font-size:44px;line-height:1")}>20+</div><div style={s(`font-family:${UI};font-size:13px;letter-spacing:0.06em;color:#3A2E80;margin-top:6px`)}>años de experiencia</div></div>
-              <div><div style={s("font-size:44px;line-height:1")}>12</div><A href="/terapias/" css={`display:block;font-family:${UI};font-size:13px;letter-spacing:0.06em;color:#3A2E80;margin-top:6px;border-bottom:1px solid #FDBF3B`}>terapias integradas</A></div>
+              <div><div style={s("font-size:44px;line-height:1")}>11</div><A href="/terapias/" css={`display:block;font-family:${UI};font-size:13px;letter-spacing:0.06em;color:#3A2E80;margin-top:6px;border-bottom:1px solid #FDBF3B`}>terapias integradas</A></div>
             </div>
             <div style={s(`display:flex;flex-wrap:wrap;gap:14px;margin-top:36px;font-family:${UI}`)}>
               <A href="/irina-perez/" pill cls="btn-navy" css="display:inline-flex;align-items:center;gap:10px;background:#110366;color:#FEFAFF;padding:15px 30px;border-radius:999px;font-size:14px;letter-spacing:0.04em">Conoce su historia <span>→</span></A>
