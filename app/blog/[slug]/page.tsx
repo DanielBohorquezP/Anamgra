@@ -44,7 +44,7 @@ function InlineCta({ cta }: { cta: Cta }) {
       </div>
       <div className="post-cta-img" style={s("position:relative;min-height:340px")}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/assets/irina-2.jpg" alt="Dra. Irina Pérez, médica y terapeuta holística en Orlando, FL" loading="lazy" style={s("position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%")} />
+        <img src="/assets/irina-2.jpg" alt="Dra. Irina Pérez, terapeuta holística en Orlando, FL" loading="lazy" style={s("position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%")} />
       </div>
     </aside>
   );
@@ -150,11 +150,6 @@ export default async function ArticuloPage({ params }: Props) {
                 ))}
               </ol>
             </section>
-
-            <div style={s("margin-top:40px;display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;padding:22px 24px;border-radius:18px;border:1.5px solid #110366;background:#FEFAFF")}>
-              <img src="/assets/i-alerta.png" alt="" style={s("width:56px;height:62px;object-fit:contain")} />
-              <p style={s("margin:0;font-size:16px;line-height:1.55")}>Este contenido es informativo y no sustituye la consulta, el diagnóstico ni el tratamiento médico. Ante una urgencia, llama al 911.</p>
-            </div>
 
             <section aria-label="Terapias relacionadas" style={s("margin-top:56px")}>
               <h2 style={s("margin:0 0 20px;font-weight:400;font-size:30px")}>Terapias relacionadas</h2>

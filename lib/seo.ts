@@ -52,7 +52,7 @@ const businessNode = (virtual = true) => ({
   image: `${SITE}/og-default.png`,
   logo: `${SITE}/assets/logo.png`,
   priceRange: "$85–$165",
-  address: { "@type": "PostalAddress", addressLocality: D.biz.city, addressRegion: D.biz.region, addressCountry: D.biz.country },
+  address: { "@type": "PostalAddress", streetAddress: D.legal.streetAddress || undefined, addressLocality: D.biz.city, addressRegion: D.biz.region, addressCountry: D.biz.country },
   areaServed: virtual
     ? [{ "@type": "City", name: "Orlando" }, { "@type": "City", name: "Davenport" }, { "@type": "Country", name: "Estados Unidos (atención virtual)" }]
     : [{ "@type": "City", name: "Orlando" }, { "@type": "City", name: "Davenport" }],
@@ -117,7 +117,7 @@ export const homeLd = () => ({
       image: [`${SITE}/og-default.png`, `${SITE}/assets/logo.png`],
       logo: `${SITE}/assets/logo.png`,
       priceRange: "$85–$165",
-      address: { "@type": "PostalAddress", addressLocality: "Orlando", addressRegion: "FL", addressCountry: "US" },
+      address: { "@type": "PostalAddress", streetAddress: D.legal.streetAddress || undefined, addressLocality: "Orlando", addressRegion: "FL", addressCountry: "US" },
       areaServed: [{ "@type": "City", name: "Orlando" }, { "@type": "City", name: "Davenport" }],
       sameAs: IG,
       hasOfferCatalog: {
@@ -150,13 +150,13 @@ export const homeLd = () => ({
 /* ---------- Sobre Irina ---------- */
 export const irinaMeta = (): Metadata =>
   meta({
-    title: "Dra. Irina Pérez: médica y terapeuta holística en Orlando",
+    title: "Dra. Irina Pérez: terapeuta holística en Orlando, FL",
     description:
-      "Conoce a la Dra. Irina Pérez: médica con más de 20 años integrando medicina y terapias holísticas (Reiki, homeopatía, esencias florales, masaje terapéutico) en Orlando, Florida.",
+      "Conoce a la Dra. Irina Pérez: terapeuta de masajes con licencia en Florida y más de 20 años en terapias holísticas (Reiki, homeopatía, esencias florales, masaje terapéutico) en Orlando, Florida.",
     path: "/irina-perez/",
     ogTitle: "Dra. Irina Pérez · AnamGra Holistic Therapies",
     image: `${SITE}/og-irina.jpg`,
-    imageAlt: "Dra. Irina Pérez, médica y terapeuta holística en Orlando, FL",
+    imageAlt: "Dra. Irina Pérez, terapeuta holística en Orlando, FL",
     type: "profile",
   });
 
@@ -166,9 +166,9 @@ export const irinaLd = () => ({
   "@id": AUTHOR,
   name: "Irina Pérez",
   url: `${SITE}/irina-perez/`,
-  image: { "@type": "ImageObject", url: IRINA_PHOTO, width: 1086, height: 1448, caption: "Dra. Irina Pérez, médica y terapeuta holística" },
+  image: { "@type": "ImageObject", url: IRINA_PHOTO, width: 1086, height: 1448, caption: "Dra. Irina Pérez, terapeuta holística" },
   honorificPrefix: "Dra.",
-  jobTitle: "Médica y terapeuta holística",
+  jobTitle: "Terapeuta de masajes con licencia en Florida y terapeuta holística",
   worksFor: { "@type": "Organization", name: "AnamGra Holistic Therapies" },
   address: { "@type": "PostalAddress", addressLocality: "Orlando", addressRegion: "FL", addressCountry: "US" },
   email: D.biz.email,
@@ -203,8 +203,8 @@ const SERVICE_SEO: Record<string, { title: string; description: string }> = {
     description: "Cupping therapy con ventosas, presencial en Orlando, FL: alivia la tensión muscular con una técnica corporal personalizada. 60 min con cita previa.",
   },
   homeopatia: {
-    title: "Homeopatía en Orlando y online: consulta médica | AnamGra",
-    description: "Consulta de homeopatía en Orlando y online con una médica: tratamiento individualizado según tus características. Agenda por WhatsApp.",
+    title: "Homeopatía en Orlando y online: consulta individual | AnamGra",
+    description: "Consulta de homeopatía en Orlando y online con la Dra. Irina Pérez: acompañamiento individual según tus características. Agenda por WhatsApp.",
   },
   reflexologia: {
     title: "Reflexología podal presencial en Orlando, FL | AnamGra",

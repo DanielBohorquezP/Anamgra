@@ -11,6 +11,13 @@ const GRID = "display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1f
 
 export default function SiteFooter() {
   const b = DATA.biz;
+  const l = DATA.legal;
+  const license = [
+    `${DATA.author.name}, ${l.licenseType}${l.licenseNumber && `, ${l.licenseNumber}`}`,
+    l.establishmentNumber && `Establecimiento ${l.establishmentNumber}`,
+    l.streetAddress,
+    `Tel. ${b.phoneLabel}`,
+  ].filter(Boolean).join(" · ");
   return (
     <footer style={s("position:relative;overflow:hidden;background:#110366;color:#FEFAFF;padding:80px 24px 36px")}>
       <div
@@ -84,8 +91,9 @@ export default function SiteFooter() {
         </nav>
 
         <p style={s(`margin:0;font-family:${UI};font-size:13px;opacity:0.6`)}>
-          © 2026 AnamGra Holistic Therapy. Estas sesiones son un acompañamiento de bienestar integral y no sustituyen la atención médica de urgencias.
+          © 2026 AnamGra Holistic Therapy.
         </p>
+        <p style={s(`margin:10px 0 0;font-family:${UI};font-size:13px;opacity:0.8`)}>{license}</p>
         <p style={s(`margin:10px 0 0;font-family:${UI};font-size:13px;opacity:0.6`)}>
           Desarrollo y SEO por{" "}
           <a href="https://www.oppi.digital/" target="_blank" rel="noopener" style={s("color:inherit;border-bottom:1px solid rgba(254,250,255,0.5)")}>

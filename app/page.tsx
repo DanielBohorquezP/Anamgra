@@ -55,7 +55,7 @@ const info = [
   { icon: "i-virtual", title: "Sesiones virtuales", text: "La atención se realiza de manera virtual, desde la comodidad y privacidad de tu hogar." },
   { icon: "i-conf", title: "Espacio confidencial", text: "Tu información y lo conversado durante la sesión son tratados con respeto y confidencialidad." },
   { icon: "i-reloj", title: "Duración aproximada", text: "Cada sesión tiene una duración aproximada de 60 minutos." },
-  { icon: "i-alerta", title: "No reemplaza la atención médica de urgencias", text: "Estas sesiones son un acompañamiento de bienestar integral y no sustituyen la atención de urgencias." },
+  { icon: "i-consulta", title: "Sesión a tu medida", text: "Cuéntanos cómo te sientes y si tienes una condición de salud, estás embarazada o tomas medicación, y adaptamos la sesión a ti." },
 ];
 
 const ic = {
@@ -74,7 +74,7 @@ const contacts = [
 ];
 
 const formacion = [
-  ["2002", "Médica cirujana y general", "Fundación Universitaria Juan N. Corpas · Bogotá"],
+  ["2002", "Médica cirujana y general", "Fundación Universitaria Juan N. Corpas · Bogotá, Colombia"],
   ["2012", "Terapéuticas alternativas y farmacología vegetal", "Fundación Universitaria Juan N. Corpas · Bogotá"],
   ["2019", "Especialista en seguridad y salud en el trabajo", "Corporación Universitaria UNITEC"],
   ["2021", "Máster en medicina estética", "TECH Universidad Tecnológica"],
@@ -131,15 +131,15 @@ export default function Home() {
           <div style={s("position:relative;max-width:440px;width:100%;justify-self:center;padding:16px")}>
             <div style={s("position:absolute;inset:0;border:2px solid #FDBF3B;border-radius:999px 999px 34px 34px")} />
             <div style={s("position:relative;width:100%;aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;background:#D8C7FA")}>
-              <Image src="/assets/irina-1.jpg" alt="Dra. Irina Pérez, médica y terapeuta holística en Orlando" fill sizes="(max-width: 480px) 90vw, 440px" style={s("object-fit:cover;object-position:50% 20%")} />
+              <Image src="/assets/irina-1.jpg" alt="Dra. Irina Pérez, terapeuta holística en Orlando" fill sizes="(max-width: 480px) 90vw, 440px" style={s("object-fit:cover;object-position:50% 20%")} />
             </div>
             <img src="/assets/lotus.png" alt="" style={s("position:absolute;bottom:-28px;left:50%;transform:translateX(-50%);width:64px;background:#FEFAFF;border-radius:50%;padding:8px")} />
           </div>
           <div>
             <Eyebrow>Conoce a Irina</Eyebrow>
             <h2 style={s("margin:0;font-weight:400;font-size:clamp(44px,6.5vw,80px);line-height:1.02")}>Dra. Irina Pérez</h2>
-            <p style={s(`margin:6px 0 0;font-family:${SCRIPT};font-size:clamp(30px,3.8vw,44px);line-height:1.2`)}>Médica y terapeuta holística</p>
-            <p style={s("margin:28px 0 0;font-size:19px;line-height:1.6;color:#3A2E80;text-wrap:pretty")}>Médica con formación y especialización en terapias alternativas, apasionada por la conexión entre el cuerpo, la mente, las emociones y la energía.</p>
+            <p style={s(`margin:6px 0 0;font-family:${SCRIPT};font-size:clamp(30px,3.8vw,44px);line-height:1.2`)}>Terapeuta holística</p>
+            <p style={s("margin:28px 0 0;font-size:19px;line-height:1.6;color:#3A2E80;text-wrap:pretty")}>Terapeuta de masajes con licencia en Florida y médica graduada en Colombia, con formación y especialización en terapias alternativas, apasionada por la conexión entre el cuerpo, la mente, las emociones y la energía.</p>
             <p style={s("margin:16px 0 0;font-size:19px;line-height:1.6;color:#3A2E80;text-wrap:pretty")}>Con más de 20 años acompañando procesos de bienestar, integra conocimientos médicos y terapias holísticas para ofrecer una mirada individual, cercana y respetuosa de cada persona.</p>
             <div style={s("margin-top:36px;padding-top:28px;border-top:1px solid rgba(17,3,102,0.12)")}>
               <h3 style={s(`margin:0 0 18px;font-family:${UI};font-weight:500;font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:#110366`)}>Formación</h3>

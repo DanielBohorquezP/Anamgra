@@ -128,14 +128,6 @@ export default async function ServicioPage({ params }: Props) {
                 </li>
               ))}
             </ul>
-            <div style={s("margin-top:34px;display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start;padding:24px;border-radius:20px;background:#FEFAFF;border:1.5px solid #110366")}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/i-alerta.png" alt="" style={s("width:64px;height:70px;object-fit:contain")} />
-              <div>
-                <h3 style={s("margin:0 0 6px;font-weight:400;font-size:19px;text-transform:uppercase;letter-spacing:0.02em")}>Ten en cuenta</h3>
-                <p style={s("margin:0;font-size:17px;line-height:1.55")}>Es un acompañamiento de bienestar integral y no sustituye la atención médica ni de urgencias. Si tienes una condición de salud, estás embarazada o tomas medicación, coméntalo antes de tu sesión.</p>
-              </div>
-            </div>
           </div>
           <div>
             <h2 style={s("margin:0 0 24px;font-weight:400;font-size:clamp(32px,4vw,48px);line-height:1.1")}>Cómo es tu sesión</h2>

@@ -61,8 +61,8 @@ export default function IrinaPage() {
             </nav>
             <Eyebrow>¿Quién es Irina?</Eyebrow>
             <h1 style={s("margin:0;font-weight:400;font-size:clamp(48px,7.5vw,92px);line-height:1")}>Conoce a Irina Pérez</h1>
-            <p style={s(`margin:8px 0 0;font-family:${SCRIPT};font-size:clamp(32px,4vw,48px);line-height:1.2`)}>médica y terapeuta holística</p>
-            <p style={s("margin:28px 0 0;font-size:20px;line-height:1.6;color:#3A2E80;text-wrap:pretty;max-width:560px")}>Soy Irina Pérez, médica con formación y especialización en terapias alternativas, apasionada por el bienestar integral y por la conexión que existe entre el cuerpo, la mente, las emociones y la energía.</p>
+            <p style={s(`margin:8px 0 0;font-family:${SCRIPT};font-size:clamp(32px,4vw,48px);line-height:1.2`)}>terapeuta holística</p>
+            <p style={s("margin:28px 0 0;font-size:20px;line-height:1.6;color:#3A2E80;text-wrap:pretty;max-width:560px")}>Soy Irina Pérez, terapeuta de masajes con licencia en Florida y médica graduada en Colombia, con formación y especialización en terapias alternativas, apasionada por el bienestar integral y por la conexión que existe entre el cuerpo, la mente, las emociones y la energía.</p>
             <div style={s("display:flex;flex-wrap:wrap;gap:40px;margin-top:36px")}>
               {[["20+", "años de experiencia"], ["7", "títulos y diplomados"], ["2", "países: Colombia y EE. UU."]].map(([n, l]) => (
                 <div key={n}><div style={s("font-size:48px;line-height:1")}>{n}</div><div style={s(`font-family:${UI};font-size:13px;color:#3A2E80;margin-top:6px`)}>{l}</div></div>
@@ -102,7 +102,7 @@ export default function IrinaPage() {
             <p style={s("margin:0;font-size:24px;line-height:1.5;color:#FEFAFF")}>Mi camino hacia las terapias holísticas nació de una de las experiencias más profundas y transformadoras de mi vida: la hospitalización de mi hijo mayor por un problema respiratorio.</p>
             <p style={s(P)}>Aquel momento despertó en mí una búsqueda personal y profesional. Como madre y médica, sentí la necesidad de explorar herramientas complementarias que pudieran acompañar su recuperación, fortalecer su bienestar y ayudarme a comprender la salud desde una perspectiva más integral.</p>
             <p style={s(P)}>Esa experiencia abrió ante mí un mundo de posibilidades y profundizó mi conexión con las terapias alternativas. Lo que comenzó como una búsqueda motivada por el amor de una madre se convirtió en una vocación que ha acompañado mi vida y mi práctica profesional durante más de dos décadas.</p>
-            <p style={s(P)}>Con el tiempo, estas herramientas también formaron parte de mi manera de acompañar a mis pacientes, siempre desde el respeto por cada persona y entendiendo que cada proceso es diferente. Mi experiencia familiar me permitió valorar aún más la importancia del cuidado, la prevención y la atención integral, sin sustituir los tratamientos médicos que cada situación pueda requerir.</p>
+            <p style={s(P)}>Con el tiempo, estas herramientas también formaron parte de mi manera de acompañar a las personas, siempre desde el respeto por cada persona y entendiendo que cada proceso es diferente. Mi experiencia familiar me permitió valorar aún más la importancia del cuidado, la prevención y la atención integral.</p>
             <p style={s(P)}>Hoy miro hacia atrás con gratitud, porque aquella experiencia no solo transformó mi manera de comprender el bienestar, sino que también me ayudó a descubrir una parte esencial de mi propósito: compartir lo aprendido y acompañar a otros con conocimiento, sensibilidad y amor.</p>
           </div>
         </div>

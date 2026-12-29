@@ -110,13 +110,6 @@ export default async function ExperienciaPage({ params }: Props) {
                 </li>
               ))}
             </ul>
-            <div style={s("margin-top:34px;display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start;padding:24px;border-radius:20px;background:#FEFAFF;border:1.5px solid #110366")}>
-              <img src="/assets/i-alerta.png" alt="" style={s("width:64px;height:70px;object-fit:contain")} />
-              <div>
-                <h3 style={s("margin:0 0 6px;font-weight:400;font-size:19px;text-transform:uppercase;letter-spacing:0.02em")}>Ten en cuenta</h3>
-                <p style={s("margin:0;font-size:17px;line-height:1.55")}>Es un acompañamiento de bienestar integral y no sustituye la atención médica ni de urgencias. Si tienes una condición de salud, estás embarazada o tomas medicación, coméntalo antes de tu sesión.</p>
-              </div>
-            </div>
           </div>
           <aside aria-label="Datos clave" style={s("background:#110366;color:#FEFAFF;border-radius:28px;padding:34px 32px")}>
             <div style={s(`font-family:${UI};font-size:12px;letter-spacing:0.2em;text-transform:uppercase;opacity:0.75;margin-bottom:10px`)}>Datos clave</div>
